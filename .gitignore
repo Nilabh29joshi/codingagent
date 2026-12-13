@@ -1,0 +1,8 @@
+.env
+backend/.env
+backend/workspaces/
+backend/tasks.db
+backend/__pycache__/
+backend/.venv/
+frontend/node_modules/
+frontend/dist/
